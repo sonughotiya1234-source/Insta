@@ -1,0 +1,10 @@
+{
+  "name": "photogram-demo",
+  "version": "1.0.0",
+  "description": "A safe Instagram-inspired demo social app with local-only authentication.",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "build": "node scripts/validate-app.js"
+  }
+}
